@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/20" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.papantsh.onlineshop.DashboardController">
+
+    
+
+    <left>
+        <VBox spacing="12" style="-fx-padding: 20; -fx-background-color: #2C3E50;">
+            <Button text="Home" fx:id="btnHome" prefWidth="150" onAction="#onHomeClick" />
+            <Button text="Shop" fx:id="btnShop" prefWidth="150" onAction="#onShopClick" />
+            <Button text="Cart" fx:id="btnCart" prefWidth="150" onAction="#onCartClick" />
+            <Button text="Orders" fx:id="btnOrders" prefWidth="150" onAction="#onOrdersClick" />
+            <Button text="Profile" fx:id="btnProfile" prefWidth="150" onAction="#onProfileClick" />
+            <Region prefHeight="8" />
+            <Button text="Logout" fx:id="btnLogout" prefWidth="150" />
+        </VBox>
+    </left>
+
+    <center>
+        <Label fx:id="lblMain" text="Welcome to Dashboard!" style="-fx-font-size: 24; -fx-padding: 20;" />
+    </center>
+
+</BorderPane>

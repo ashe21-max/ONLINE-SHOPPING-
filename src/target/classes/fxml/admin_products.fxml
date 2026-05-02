@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.control.cell.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.papantsh.onlineshop.AdminProductsController"
+            prefWidth="600" prefHeight="400"
+            style="-fx-background-color: linear-gradient(to bottom right, #36D1DC, #5B86E5);">
+
+    <children>
+        <VBox spacing="15" AnchorPane.topAnchor="10" AnchorPane.leftAnchor="10" AnchorPane.rightAnchor="10"
+              style="-fx-background-color: rgba(255,255,255,0.9);
+                     -fx-background-radius: 20;
+                     -fx-padding: 20;
+                     -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 15,0,0,5);">
+
+            <!-- Title -->
+            <Label text="Admin - Manage Products"
+                   style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill:#2C3E50;" />
+
+            <!-- Search & Filter -->
+            <HBox spacing="10">
+                <TextField fx:id="tfSearch" promptText="Search products..." prefWidth="180"
+                           style="-fx-background-radius: 10; -fx-background-color:white; -fx-border-color:#2980B9; -fx-border-radius:10; -fx-padding:6;" />
+                <ComboBox fx:id="cbCategory" promptText="All categories" prefWidth="140"
+                          style="-fx-background-radius:10; -fx-padding:6;" />
+                <Button text="Filter" fx:id="btnFilter"
+                        style="-fx-background-color:#2ECC71; -fx-text-fill:white; -fx-font-weight:bold; -fx-background-radius:12; -fx-cursor:hand;" />
+                <Button text="Clear" fx:id="btnClear"
+                        style="-fx-background-color:#E74C3C; -fx-text-fill:white; -fx-font-weight:bold; -fx-background-radius:12; -fx-cursor:hand;" />
+            </HBox>
+
+            <!-- Products Table -->
+            <TableView fx:id="tableProducts" prefHeight="250"
+                       style="-fx-background-radius:12; -fx-border-radius:12; -fx-border-color:#2980B9; -fx-border-width:2; -fx-background-color:white;">
+                <columns>
+                    <TableColumn fx:id="colId" text="ID" prefWidth="50" style="-fx-font-weight:bold;" />
+                    <TableColumn fx:id="colName" text="Name" prefWidth="150" style="-fx-font-weight:bold;" />
+                    <TableColumn fx:id="colDescription" text="Description" prefWidth="120" style="-fx-font-weight:bold;" />
+                    <TableColumn fx:id="colCategory" text="Category" prefWidth="100" style="-fx-font-weight:bold;" />
+                    <TableColumn fx:id="colStatus" text="Status" prefWidth="80" style="-fx-font-weight:bold;" />
+                    <TableColumn fx:id="colPrice" text="Price" prefWidth="70" style="-fx-font-weight:bold;" />
+                    <TableColumn fx:id="colStock" text="Stock" prefWidth="60" style="-fx-font-weight:bold;" />
+                    <TableColumn fx:id="colImage" text="Image" prefWidth="20" style="-fx-font-weight:bold;" />
+                </columns>
+            </TableView>
+
+            <!-- Action Buttons -->
+            <HBox spacing="12">
+                <Button text="Add Product" onAction="#onAddProduct"
+                        style="-fx-background-color:#3498DB; -fx-text-fill:white; -fx-font-weight:bold; -fx-background-radius:12; -fx-cursor:hand;" />
+                <Button text="Edit Product" onAction="#onEditProduct"
+                        style="-fx-background-color:#F1C40F; -fx-text-fill:white; -fx-font-weight:bold; -fx-background-radius:12; -fx-cursor:hand;" />
+                <Button text="Toggle Active" onAction="#onDeleteProduct"
+                        style="-fx-background-color:#E67E22; -fx-text-fill:white; -fx-font-weight:bold; -fx-background-radius:12; -fx-cursor:hand;" />
+            </HBox>
+
+            <!-- Back Button -->
+            <Button text="Back to Dashboard" fx:id="btnBack" prefWidth="180"
+                    style="-fx-background-color:#95A5A6; -fx-text-fill:white; -fx-font-weight:bold; -fx-background-radius:12; -fx-cursor:hand;" />
+
+            <!-- Status Label -->
+            <Label fx:id="statusLabel" textFill="red" style="-fx-font-size:14px; -fx-font-weight:bold;" />
+
+        </VBox>
+    </children>
+</AnchorPane>

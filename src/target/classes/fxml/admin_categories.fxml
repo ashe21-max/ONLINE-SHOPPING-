@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/20"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.papantsh.onlineshop.AdminCategoriesController"
+            style="-fx-background-color: linear-gradient(to bottom right, #8E2DE2, #4A00E0);">
+
+    <center>
+        <VBox spacing="15"
+              style="-fx-padding:20;
+                     -fx-background-color: rgba(255,255,255,0.9);
+                     -fx-background-radius: 20;
+                     -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 15,0,0,5);
+                     -fx-max-width:700;
+                     -fx-alignment: center;">
+
+            <!-- Title -->
+            <Label text="Category Management"
+                   style="-fx-font-size:28px;
+                          -fx-font-weight:bold;
+                          -fx-text-fill:#2C3E50;
+                          -fx-padding: 10;" />
+
+            <!-- Input & Buttons -->
+            <HBox spacing="12" alignment="CENTER">
+                <TextField fx:id="txtCategoryName" promptText="Category name"
+                           style="-fx-background-radius: 10;
+                                  -fx-background-color: white;
+                                  -fx-padding: 8;
+                                  -fx-font-size:14px;
+                                  -fx-border-color: #2980B9;
+                                  -fx-border-radius: 10;" />
+
+                <Button text="Add" fx:id="btnAdd"
+                        style="-fx-background-color: #2ECC71;
+                               -fx-background-radius: 12;
+                               -fx-text-fill: white;
+                               -fx-font-weight: bold;
+                               -fx-font-size:14px;
+                               -fx-cursor: hand;
+                               -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5,0,0,2);" />
+
+                <Button text="Update" fx:id="btnUpdate"
+                        style="-fx-background-color: #F1C40F;
+                               -fx-background-radius: 12;
+                               -fx-text-fill: white;
+                               -fx-font-weight: bold;
+                               -fx-font-size:14px;
+                               -fx-cursor: hand;
+                               -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5,0,0,2);" />
+
+                <Button text="Delete" fx:id="btnDelete"
+                        style="-fx-background-color: #E74C3C;
+                               -fx-background-radius: 12;
+                               -fx-text-fill: white;
+                               -fx-font-weight: bold;
+                               -fx-font-size:14px;
+                               -fx-cursor: hand;
+                               -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5,0,0,2);" />
+            </HBox>
+
+            <!-- Table -->
+            <TableView fx:id="tblCategories" prefHeight="330"
+                       style="-fx-background-radius: 12;
+                              -fx-border-radius: 12;
+                              -fx-border-color: #2980B9;
+                              -fx-border-width: 2;
+                              -fx-background-color: white;">
+                <columns>
+                    <TableColumn fx:id="colCatId" text="ID" prefWidth="80"
+                                 style="-fx-font-weight:bold; -fx-font-size:14px;" />
+                    <TableColumn fx:id="colCatName" text="Name" prefWidth="320"
+                                 style="-fx-font-weight:bold; -fx-font-size:14px;" />
+                </columns>
+            </TableView>
+
+        </VBox>
+    </center>
+
+</BorderPane>

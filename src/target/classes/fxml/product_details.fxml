@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.papantsh.onlineshop.ProductDetailsController" prefWidth="480" prefHeight="360">
+    <top>
+        <fx:include source="nav_buttons.fxml" />
+        <Label text="Product Details" style="-fx-font-size:18; -fx-font-weight:bold;" BorderPane.alignment="CENTER" />
+    </top>
+    <center>
+        <HBox spacing="12" style="-fx-padding: 12;">
+            <ImageView fx:id="ivProduct" fitWidth="320" fitHeight="240" preserveRatio="true" />
+            <VBox spacing="8">
+                <Label fx:id="lblName" style="-fx-font-size:16; -fx-font-weight:bold;" wrapText="true" />
+                <Label fx:id="lblCategory" wrapText="true" />
+                <Label fx:id="lblPrice" />
+                <Label fx:id="lblStock" />
+                <TextArea fx:id="txtDescription" editable="false" wrapText="true" prefRowCount="6" prefWidth="140" />
+            </VBox>
+        </HBox>
+    </center>
+    <bottom>
+        <HBox alignment="CENTER_RIGHT" spacing="10" style="-fx-padding: 8;">
+            <Button text="Close" fx:id="btnClose" />
+        </HBox>
+    </bottom>
+</BorderPane>

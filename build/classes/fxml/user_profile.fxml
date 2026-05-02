@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.ImageView?>
+<AnchorPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.papantsh.onlineshop.UserProfileController" prefWidth="800" prefHeight="600">
+    <children>
+        <VBox spacing="12" AnchorPane.topAnchor="12" AnchorPane.leftAnchor="12" AnchorPane.rightAnchor="12">
+            <fx:include source="nav_buttons.fxml" />
+            <Label text="My Profile" style="-fx-font-size:20px; -fx-font-weight:bold;" />
+            <HBox spacing="16">
+                <VBox spacing="8" prefWidth="120" alignment="TOP_CENTER">
+                    <ImageView fx:id="imgProfile" fitWidth="100" fitHeight="100" preserveRatio="true" style="-fx-effect: dropshadow(two-pass-box, rgba(0,0,0,0.12), 6,0,0,2); -fx-background-radius:6;" />
+                    <Button text="Upload" fx:id="btnUpload" />
+                    <Label fx:id="lblImageStatus" />
+                </VBox>
+                <VBox spacing="8" prefWidth="420">
+                    <Label text="Username" />
+                    <TextField fx:id="tfUsername" />
+                    <Label text="Email" />
+                    <TextField fx:id="tfEmail" />
+                    <Label text="Phone" />
+                    <TextField fx:id="tfPhone" />
+                    <Label text="Address" />
+                    <TextField fx:id="tfAddress" />
+                    <Label text="Account created" />
+                    <Label fx:id="lblCreatedAt" />
+                    <HBox spacing="8" alignment="CENTER_RIGHT">
+                        <Button text="Save Changes" fx:id="btnSave" />
+                        <Label fx:id="lblStatus" />
+                    </HBox>
+                </VBox>
+
+                <VBox spacing="8" prefWidth="320">
+                    <TitledPane text="Change Password" expanded="true">
+                        <GridPane hgap="8" vgap="8" style="-fx-padding:8;">
+                            <Label text="Current password:" GridPane.rowIndex="0" GridPane.columnIndex="0" />
+                            <PasswordField fx:id="pfCurrent" GridPane.rowIndex="0" GridPane.columnIndex="1" />
+                            <Label text="New password:" GridPane.rowIndex="1" GridPane.columnIndex="0" />
+                            <PasswordField fx:id="pfNew" GridPane.rowIndex="1" GridPane.columnIndex="1" />
+                            <Label text="Confirm new:" GridPane.rowIndex="2" GridPane.columnIndex="0" />
+                            <PasswordField fx:id="pfConfirm" GridPane.rowIndex="2" GridPane.columnIndex="1" />
+                            <HBox spacing="8" GridPane.rowIndex="3" GridPane.columnIndex="1" alignment="CENTER_RIGHT">
+                                <Button text="Change Password" fx:id="btnChangePassword" />
+                            </HBox>
+                        </GridPane>
+                    </TitledPane>
+                </VBox>
+            </HBox>
+        </VBox>
+    </children>
+</AnchorPane>

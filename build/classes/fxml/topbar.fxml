@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+
+<HBox xmlns="http://javafx.com/javafx/20" xmlns:fx="http://javafx.com/fxml/1" spacing="10" style="-fx-padding: 10; -fx-background-color: #ecf0f1; -fx-alignment: center-right;">
+    <children>
+        <HBox spacing="8" alignment="CENTER_LEFT">
+            <ImageView fx:id="imgAvatar" fitWidth="28" fitHeight="28" preserveRatio="true" style="-fx-effect: dropshadow(two-pass-box, rgba(0,0,0,0.12), 4,0,0,1); -fx-background-radius:14;" />
+            <Label fx:id="lblUserInfo" style="-fx-font-size: 14; -fx-padding: 0 10 0 10;" HBox.hgrow="ALWAYS" />
+        </HBox>
+        <Button fx:id="btnProfile" text="Profile" />
+    </children>
+</HBox>

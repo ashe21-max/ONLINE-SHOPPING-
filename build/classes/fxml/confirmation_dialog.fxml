@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<!-- Deprecated: replaced by styled JavaFX Alert dialogs -->
+<VBox xmlns="http://javafx.com/javafx/20" xmlns:fx="http://javafx.com/fxml/1" spacing="12" alignment="CENTER" style="-fx-padding:12;">
+    <Label text="(Deprecated) Use system confirmation dialog." wrapText="true" />
+</VBox>

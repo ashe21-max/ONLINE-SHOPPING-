@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<VBox xmlns="http://javafx.com/javafx/20" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.papantsh.onlineshop.SettingsController" spacing="12" style="-fx-padding: 12;">
+    <fx:include source="nav_buttons.fxml" />
+    <Label text="System Settings" style="-fx-font-size: 22; -fx-font-weight: bold;" />
+
+    <TitledPane text="Admin Password" expanded="true">
+        <GridPane hgap="8" vgap="8" style="-fx-padding:8;">
+            <Label text="Current password:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+            <PasswordField fx:id="pfCurrent" GridPane.rowIndex="0" GridPane.columnIndex="1" />
+            <Label text="New password:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+            <PasswordField fx:id="pfNew" GridPane.rowIndex="1" GridPane.columnIndex="1" />
+            <Label text="Confirm new:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+            <PasswordField fx:id="pfConfirm" GridPane.rowIndex="2" GridPane.columnIndex="1" />
+            <HBox spacing="8" GridPane.rowIndex="3" GridPane.columnIndex="1" alignment="CENTER_RIGHT">
+                <Button text="Change Password" fx:id="btnChangePassword" />
+                <Label fx:id="lblPassStatus" textFill="green" />
+            </HBox>
+        </GridPane>
+    </TitledPane>
+
+    <TitledPane text="Database &amp; Exports" expanded="false">
+        <VBox spacing="8" style="-fx-padding:8;">
+            <HBox spacing="8">
+                <Label text="DB file:" />
+                <Label fx:id="lblDbPath" style="-fx-font-weight: bold;" />
+            </HBox>
+            <!-- Profile image upload for logged-in users -->
+            <HBox spacing="8" alignment="CENTER_LEFT">
+                <Label text="Profile image:" />
+                <ImageView fx:id="imgProfileSmall" fitWidth="48" fitHeight="48" preserveRatio="true" />
+                <Button text="Upload Profile Image" fx:id="btnUploadProfile" />
+                <Label fx:id="lblProfileUploadStatus" />
+            </HBox>
+            <HBox spacing="8">
+                <Button text="Backup DB" fx:id="btnBackup" />
+                <Button text="Export CSV (Products, Users, Orders)" fx:id="btnExportCsv" />
+                <Label fx:id="lblExportStatus" textFill="green" />
+            </HBox>
+        </VBox>
+    </TitledPane>
+
+    <TitledPane text="Application Logs" expanded="false">
+        <VBox spacing="6" style="-fx-padding:8;">
+            <HBox spacing="8">
+                <Label text="Show last" />
+                <ComboBox fx:id="cbLines" />
+                <Button text="Reload" fx:id="btnReloadLogs" />
+                <Button text="Clear Logs" fx:id="btnClearLogs" />
+            </HBox>
+            <TextArea fx:id="txtLogs" prefRowCount="12" wrapText="false" />
+        </VBox>
+    </TitledPane>
+
+    <TitledPane text="Maintenance" expanded="false">
+        <VBox spacing="8" style="-fx-padding:8;">
+            <Button text="Re-run DB migrations" fx:id="btnMigrate" />
+            <Button text="Open backups folder" fx:id="btnOpenBackups" />
+        </VBox>
+    </TitledPane>
+</VBox>

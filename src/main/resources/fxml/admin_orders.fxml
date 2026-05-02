@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/20"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.papantsh.onlineshop.AdminOrdersController"
+            style="-fx-background-color: linear-gradient(to bottom right, #36D1DC, #5B86E5);">
+
+    <!-- Topbar -->
+    <top>
+        <fx:include source="topbar.fxml" fx:id="topbar" />
+    </top>
+
+    <!-- Center Content -->
+    <center>
+        <VBox spacing="15" style="-fx-padding: 20; -fx-background-color: rgba(255,255,255,0.9); -fx-background-radius: 20; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 15,0,0,5);">
+
+            <!-- Title -->
+            <Label text="Orders" style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill:#2C3E50;"/>
+
+            <!-- Search & Filters -->
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <TextField fx:id="tfSearch" promptText="Search by order id or username..." prefWidth="200"
+                           style="-fx-background-radius: 10; -fx-background-color:white; -fx-border-color:#2980B9; -fx-border-radius:10; -fx-padding:6;" />
+                <ChoiceBox fx:id="choiceStatusFilter" prefWidth="120" style="-fx-background-radius:10; -fx-padding:5;" />
+                <Label text="From:" />
+                <DatePicker fx:id="dpFrom" style="-fx-background-radius:10;" />
+                <Label text="To:" />
+                <DatePicker fx:id="dpTo" style="-fx-background-radius:10;" />
+                <ChoiceBox fx:id="choiceSortBy" prefWidth="120" style="-fx-background-radius:10;" />
+                <ChoiceBox fx:id="choiceSortDir" prefWidth="100" style="-fx-background-radius:10;" />
+                <Button text="Search" fx:id="btnSearch"
+                        style="-fx-background-color:#2ECC71; -fx-text-fill:white; -fx-font-weight:bold; -fx-background-radius:12; -fx-cursor:hand;" />
+                <Button text="Reset" fx:id="btnReset"
+                        style="-fx-background-color:#E74C3C; -fx-text-fill:white; -fx-font-weight:bold; -fx-background-radius:12; -fx-cursor:hand;" />
+            </HBox>
+
+            <!-- Orders Table -->
+            <TableView fx:id="tblOrders" prefHeight="300"
+                       style="-fx-background-radius:12; -fx-border-radius:12; -fx-border-color:#2980B9; -fx-border-width:2; -fx-background-color:white;">
+                <columns>
+                    <TableColumn fx:id="colId" text="ID" prefWidth="60" style="-fx-font-weight:bold;" />
+                    <TableColumn fx:id="colUser" text="User" prefWidth="160" style="-fx-font-weight:bold;" />
+                    <TableColumn fx:id="colDate" text="Date" prefWidth="160" style="-fx-font-weight:bold;" />
+                    <TableColumn fx:id="colTotal" text="Total (Birr)" prefWidth="120" style="-fx-font-weight:bold;" />
+                    <TableColumn fx:id="colStatus" text="Status" prefWidth="100" style="-fx-font-weight:bold;" />
+                </columns>
+            </TableView>
+
+            <!-- Status Update -->
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <Label text="Change status:" />
+                <ChoiceBox fx:id="choiceStatus" prefWidth="120" style="-fx-background-radius:10;" />
+                <Button text="Update Status" fx:id="btnUpdateStatus"
+                        style="-fx-background-color:#F1C40F; -fx-text-fill:white; -fx-font-weight:bold; -fx-background-radius:12; -fx-cursor:hand;" />
+            </HBox>
+
+           
+        </VBox>
+    </center>
+
+</BorderPane>

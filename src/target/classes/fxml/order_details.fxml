@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.control.cell.*?>
+
+<VBox xmlns="http://javafx.com/javafx/20" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.papantsh.onlineshop.OrderDetailsController" spacing="12" style="-fx-padding:12; -fx-background-color: white;">
+    <Label fx:id="lblTitle" style="-fx-font-size:16; -fx-font-weight:bold;" />
+
+    <GridPane hgap="8" vgap="8">
+        <Label text="Order ID:" GridPane.rowIndex="0" GridPane.columnIndex="0" />
+        <Label fx:id="lblOrderId" GridPane.rowIndex="0" GridPane.columnIndex="1" />
+
+        <Label text="Date:" GridPane.rowIndex="1" GridPane.columnIndex="0" />
+        <Label fx:id="lblDate" GridPane.rowIndex="1" GridPane.columnIndex="1" />
+
+        <Label text="Status:" GridPane.rowIndex="2" GridPane.columnIndex="0" />
+        <Label fx:id="lblStatus" GridPane.rowIndex="2" GridPane.columnIndex="1" />
+
+        <Label text="Delivery Info:" GridPane.rowIndex="3" GridPane.columnIndex="0" />
+        <Label fx:id="lblDelivery" text="(Not provided)" GridPane.rowIndex="3" GridPane.columnIndex="1" />
+    </GridPane>
+
+    <Label text="Items" style="-fx-font-weight:bold;" />
+
+    <TableView fx:id="tblItems" prefHeight="240">
+        <columns>
+            <TableColumn fx:id="colProd" text="Product" prefWidth="240" />
+            <TableColumn fx:id="colQty" text="Qty" prefWidth="80" />
+            <TableColumn fx:id="colPrice" text="Price" prefWidth="100" />
+            <TableColumn fx:id="colLineTotal" text="Total" prefWidth="120" />
+        </columns>
+    </TableView>
+
+    <GridPane hgap="8" vgap="8">
+        <Label text="Total:" GridPane.rowIndex="0" GridPane.columnIndex="0" />
+        <Label fx:id="lblTotal" GridPane.rowIndex="0" GridPane.columnIndex="1" />
+    </GridPane>
+
+    <HBox spacing="8" alignment="CENTER_RIGHT">
+        <Button fx:id="btnCancel" text="Cancel Order" />
+        <Button fx:id="btnReorder" text="Re-order" />
+        <Button text="Close" onAction="#onClose" />
+    </HBox>
+
+</VBox>

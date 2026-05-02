@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.papantsh.onlineshop.ProductListController" prefWidth="1000" prefHeight="700">
+    <top>
+        <VBox spacing="8" style="-fx-padding:12;">
+            <fx:include source="nav_buttons.fxml" />
+            <Label text="Shop" style="-fx-font-size:20; -fx-font-weight:bold;" />
+            <HBox spacing="8">
+                <TextField fx:id="tfSearch" promptText="Search products by name, description..." HBox.hgrow="ALWAYS" />
+                <ComboBox fx:id="cbCategory" promptText="Category" />
+                <TextField fx:id="tfMinPrice" promptText="Min price" prefWidth="90" />
+                <TextField fx:id="tfMaxPrice" promptText="Max price" prefWidth="90" />
+                <ComboBox fx:id="cbSort" prefWidth="140" />
+                <Button text="Apply" fx:id="btnFilter" />
+                <Button text="Clear" fx:id="btnClear" />
+            </HBox>
+        </VBox>
+    </top>
+
+    <center>
+        <ScrollPane fitToWidth="true">
+            <content>
+                <FlowPane fx:id="flowProducts" hgap="12" vgap="12" style="-fx-padding:12;" prefWrapLength="900" />
+            </content>
+        </ScrollPane>
+    </center>
+
+    <bottom>
+        <HBox spacing="12" alignment="CENTER_RIGHT" style="-fx-padding:12;">
+            <Label fx:id="lblPageInfo" />
+            <Button text="Prev" fx:id="btnPrev" />
+            <Button text="Next" fx:id="btnNext" />
+            <Button text="Back" fx:id="btnBack" />
+            <Label fx:id="statusLabel" textFill="red" />
+        </HBox>
+    </bottom>
+
+</BorderPane>

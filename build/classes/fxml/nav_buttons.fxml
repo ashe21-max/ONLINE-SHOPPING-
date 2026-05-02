@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<HBox xmlns:fx="http://javafx.com/fxml" fx:controller="com.papantsh.onlineshop.NavButtonsController" spacing="8" alignment="CENTER_RIGHT" style="-fx-padding:8;">
+    <children>
+        <Region HBox.hgrow="ALWAYS" />
+        <Button text="← Back" fx:id="btnPagePrev" onAction="#onPrev" />
+        <Button text="Shop →" fx:id="btnPageNext" onAction="#onNext" />
+    </children>
+</HBox>

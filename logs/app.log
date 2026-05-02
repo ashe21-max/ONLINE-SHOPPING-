@@ -1,0 +1,62 @@
+2025-12-10T21:41:13.170160900 [INFO] Admin opened page: admin_products.fxml by user=admin
+2025-12-10T21:41:30.366716800 [INFO] Admin opened page: admin_orders.fxml by user=admin
+2025-12-10T21:42:07.828411900 [INFO] Admin opened page: admin_products.fxml by user=admin
+2025-12-10T21:56:27.284247 [INFO] Admin opened page: admin_products.fxml by user=admin
+2025-12-10T21:56:55.498921200 [INFO] Admin opened page: admin_products.fxml by user=admin
+2025-12-10T21:58:08.490537200 [INFO] Admin opened page: admin_products.fxml by user=admin
+2025-12-10T21:58:23.082188300 [INFO] Admin opened page: admin_products.fxml by user=admin
+2025-12-10T21:59:57.576377300 [INFO] Confirm requested: Confirm - Are you sure you want to disable this product? (auto-accepted)
+2025-12-10T22:00:11.145408800 [INFO] Admin opened page: admin_categories.fxml by user=admin
+2025-12-10T22:00:22.963867100 [INFO] Confirm requested: Delete category - Delete category 'foodd'? (auto-accepted)
+2025-12-10T22:00:27.645443300 [INFO] Confirm requested: Delete category - Delete category 'food1'? (auto-accepted)
+2025-12-10T22:00:49.441853600 [INFO] Confirm requested: Delete category - Delete category 'hello'? (auto-accepted)
+2025-12-10T22:00:54.423407900 [INFO] Admin opened page: admin_products.fxml by user=admin
+2025-12-10T22:02:08.883342100 [INFO] Admin opened page: admin_recent_products.fxml by user=admin
+2025-12-10T22:02:50.998160200 [INFO] Admin opened page: admin_recent_products.fxml by user=admin
+2025-12-10T22:03:03.871407800 [INFO] Admin opened page: admin_recent_products.fxml by user=admin
+2025-12-10T22:03:17.185295500 [INFO] Admin opened page: admin_orders.fxml by user=admin
+2025-12-10T22:03:21.312822900 [INFO] Admin opened page: admin_recent_products.fxml by user=admin
+2025-12-10T22:03:38.117652 [INFO] Admin opened page: admin_products.fxml by user=admin
+2025-12-10T22:03:44.084108700 [INFO] Admin opened page: admin_recent_products.fxml by user=admin
+2025-12-10T22:03:48.097354500 [INFO] Admin opened page: admin_orders.fxml by user=admin
+2025-12-10T22:04:26.849587300 [INFO] Admin opened page: admin_orders.fxml by user=admin
+2025-12-10T22:04:28.128474400 [INFO] Admin opened page: admin_orders.fxml by user=admin
+2025-12-10T22:05:50.673593200 [INFO] Admin opened page: admin_categories.fxml by user=admin
+2025-12-10T22:24:19.965696200 [INFO] Admin opened page: admin_categories.fxml by user=admin
+2025-12-10T22:26:08.440892300 [INFO] Admin opened page: admin_recent_products.fxml by user=admin
+2025-12-10T23:59:41.533173800 [INFO] Admin opened page: admin_orders.fxml by user=admin
+2025-12-10T23:59:45.538925800 [INFO] Admin opened page: admin_recent_products.fxml by user=admin
+2025-12-10T23:59:46.507522400 [INFO] Admin opened page: admin_products.fxml by user=admin
+2025-12-11T00:02:16.506176100 [INFO] Admin opened page: admin_products.fxml by user=admin
+2025-12-11T00:04:01.288317600 [INFO] Admin opened page: admin_products.fxml by user=admin
+2025-12-11T00:04:09.463382500 [INFO] Admin opened page: admin_products.fxml by user=admin
+2025-12-11T00:05:20.690534600 [INFO] Admin opened page: admin_users.fxml by user=admin
+2025-12-11T00:07:00.019539200 [INFO] Admin opened page: admin_recent_products.fxml by user=admin
+2025-12-11T00:07:20.611454100 [INFO] Admin opened page: admin_orders.fxml by user=admin
+2025-12-11T00:07:23.182898100 [INFO] Admin opened page: admin_recent_products.fxml by user=admin
+2025-12-11T00:08:45.625592900 [INFO] Admin opened page: admin_recent_products.fxml by user=admin
+2025-12-11T00:08:46.996401400 [INFO] Admin opened page: admin_orders.fxml by user=admin
+2025-12-11T00:09:13.707881500 [INFO] Admin opened page: admin_products.fxml by user=admin
+2025-12-11T00:10:01.983121700 [INFO] Admin opened page: admin_orders.fxml by user=admin
+2025-12-11T00:10:41.056591 [INFO] Admin opened page: admin_categories.fxml by user=admin
+2025-12-11T00:10:56.882105300 [INFO] Admin opened page: admin_users.fxml by user=admin
+2025-12-11T22:19:02.954532400 [INFO] Admin opened page: admin_products.fxml by user=admin
+2025-12-11T22:19:04.205206900 [INFO] Admin opened page: admin_products.fxml by user=admin
+2025-12-11T22:20:09.389991400 [INFO] Admin opened page: admin_recent_products.fxml by user=admin
+2025-12-11T22:20:11.592885900 [INFO] Admin opened page: admin_products.fxml by user=admin
+2025-12-11T22:24:01.571757300 [INFO] Admin opened page: admin_recent_products.fxml by user=admin
+2025-12-11T22:25:07.870083200 [INFO] Admin opened page: admin_orders.fxml by user=admin
+2025-12-11T22:26:25.248484500 [INFO] Admin opened page: admin_categories.fxml by user=admin
+2025-12-11T22:27:38.034106900 [INFO] Admin opened page: admin_categories.fxml by user=admin
+2025-12-11T22:27:40.371483300 [INFO] Admin opened page: admin_users.fxml by user=admin
+2025-12-11T22:28:50.232336400 [INFO] Admin opened page: admin_users.fxml by user=admin
+2025-12-11T22:29:47.628074600 [INFO] Admin opened page: admin_users.fxml by user=admin
+2025-12-11T22:40:48.416987200 [INFO] Admin opened page: admin_products.fxml by user=admin
+2025-12-11T22:42:12.515714200 [INFO] Confirm requested: Confirm - Are you sure you want to disable this product? (auto-accepted)
+2025-12-11T22:42:23.366815800 [INFO] Admin opened page: admin_recent_products.fxml by user=admin
+2025-12-11T22:42:30.985099900 [INFO] Admin opened page: admin_orders.fxml by user=admin
+2025-12-11T22:42:57.660148400 [INFO] Admin opened page: admin_categories.fxml by user=admin
+2025-12-11T22:43:08.617286100 [INFO] Confirm requested: Delete category - Delete category 'drink'? (auto-accepted)
+2025-12-11T22:43:21.125043900 [INFO] Admin opened page: admin_users.fxml by user=admin
+2025-12-11T22:43:33.355597500 [INFO] Confirm requested: Disable user - Are you sure you want to disable user: bee? (auto-accepted)
+2025-12-11T22:53:49.176883700 [INFO] Admin opened page: admin_users.fxml by user=admin

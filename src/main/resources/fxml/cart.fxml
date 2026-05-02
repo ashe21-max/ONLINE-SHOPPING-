@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/20" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.papantsh.onlineshop.CartController"
+            prefWidth="1000" prefHeight="600"
+            style="-fx-background-color: linear-gradient(to bottom right, #36D1DC, #5B86E5);">
+
+    <children>
+        <VBox spacing="15" AnchorPane.topAnchor="10" AnchorPane.leftAnchor="10" AnchorPane.rightAnchor="10" AnchorPane.bottomAnchor="10">
+
+            <!-- Navigation Buttons -->
+            <fx:include source="nav_buttons.fxml" />
+
+            <!-- Page Title -->
+            <Label text="Your Cart" 
+                   style="-fx-font-size:26px; -fx-font-weight:bold; -fx-text-fill:#2C3E50;"/>
+
+            <HBox spacing="15">
+
+                <!-- Cart Table -->
+                <TableView fx:id="tableCart" prefHeight="420" prefWidth="640" editable="true"
+                           style="-fx-background-radius:12; 
+                                  -fx-border-radius:12; 
+                                  -fx-border-color:#2980B9; 
+                                  -fx-border-width:2; 
+                                  -fx-background-color:white;">
+                    <columns>
+                        <TableColumn fx:id="colImage" text="" prefWidth="120" />
+                        <TableColumn fx:id="colProduct" text="Product" prefWidth="220" style="-fx-font-weight:bold;"/>
+                        <TableColumn fx:id="colPrice" text="Price" prefWidth="80" style="-fx-font-weight:bold;"/>
+                        <TableColumn fx:id="colQuantity" text="Quantity" prefWidth="90" style="-fx-font-weight:bold;"/>
+                        <TableColumn fx:id="colTotal" text="Total" prefWidth="90" style="-fx-font-weight:bold;"/>
+                        <TableColumn fx:id="colRemove" text="" prefWidth="40" />
+                    </columns>
+                </TableView>
+
+                <!-- Order Summary & Delivery -->
+                <VBox spacing="15" prefWidth="300" 
+                      style="-fx-padding:15; 
+                             -fx-background-color:white; 
+                             -fx-background-radius:15; 
+                             -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.15), 10, 0, 0, 4);">
+
+                    <!-- Order Summary -->
+                    <Label text="Order Summary" 
+                           style="-fx-font-size:20px; -fx-font-weight:bold; -fx-text-fill:#2C3E50;" />
+                    <GridPane hgap="10" vgap="10">
+                        <Label text="Subtotal:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                        <Label fx:id="lblSubtotal" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+                        <Label text="Tax (15%):" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                        <Label fx:id="lblTax" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+                        <Label text="Total:" GridPane.rowIndex="2" GridPane.columnIndex="0" 
+                               style="-fx-font-weight:bold;"/>
+                        <Label fx:id="lblTotalAmount" GridPane.rowIndex="2" GridPane.columnIndex="1" 
+                               style="-fx-font-weight:bold; -fx-text-fill:#E74C3C;"/>
+                    </GridPane>
+
+                    <Separator />
+
+                    <!-- Delivery Information -->
+                    <Label text="Delivery Information" 
+                           style="-fx-font-size:16px; -fx-font-weight:bold; -fx-text-fill:#2C3E50;" />
+                    <GridPane hgap="10" vgap="10">
+                        <Label text="Address:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                        <TextField fx:id="tfDeliveryAddress" GridPane.rowIndex="0" GridPane.columnIndex="1"
+                                   style="-fx-background-radius:8; -fx-padding:5;"/>
+                        <Label text="Phone:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                        <TextField fx:id="tfDeliveryPhone" GridPane.rowIndex="1" GridPane.columnIndex="1"
+                                   style="-fx-background-radius:8; -fx-padding:5;"/>
+                    </GridPane>
+
+                    <!-- Buttons -->
+                    <HBox spacing="10" alignment="CENTER">
+                        <Button text="Continue Shopping" fx:id="btnContinue"
+                                style="-fx-background-color:#3498DB; -fx-text-fill:white; -fx-font-weight:bold; -fx-background-radius:12; -fx-cursor:hand;"/>
+                        <Button text="Proceed to Checkout" fx:id="btnCheckout"
+                                style="-fx-background-color:#2ECC71; -fx-text-fill:white; -fx-font-weight:bold; -fx-background-radius:12; -fx-cursor:hand;"
+                                onAction="#doCheckout"/>
+                    </HBox>
+
+                    <Button text="Save cart for later" fx:id="btnSaveForLater"
+                            style="-fx-background-color:#F1C40F; -fx-text-fill:white; -fx-font-weight:bold; -fx-background-radius:12; -fx-cursor:hand;"/>
+                    
+                    <!-- Status Label -->
+                    <Label fx:id="statusLabel" textFill="red" style="-fx-font-weight:bold;"/>
+
+                </VBox>
+
+            </HBox>
+        </VBox>
+    </children>
+
+</AnchorPane>

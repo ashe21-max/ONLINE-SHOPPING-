@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.control.cell.*?>
+
+<VBox xmlns="http://javafx.com/javafx/20" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.papantsh.onlineshop.OrdersController" spacing="12" style="-fx-padding: 16;">
+
+    <fx:include source="nav_buttons.fxml" />
+
+    <Label text="My Orders" style="-fx-font-size: 20; -fx-font-weight: bold;" />
+
+    <HBox spacing="8" alignment="CENTER_LEFT">
+        <TextField fx:id="tfSearch" promptText="Search orders or user" />
+        <ChoiceBox fx:id="cbStatus" />
+        <Label text="From:" />
+        <DatePicker fx:id="dpFrom" />
+        <Label text="To:" />
+        <DatePicker fx:id="dpTo" />
+        <Button text="Filter" fx:id="btnFilter" />
+        <Button text="Clear" fx:id="btnClear" />
+    </HBox>
+
+    <TableView fx:id="tblOrders" prefHeight="420">
+        <columns>
+            <TableColumn fx:id="colOrderId" text="Order ID" prefWidth="100" />
+            <TableColumn fx:id="colDate" text="Date" prefWidth="180" />
+            <TableColumn fx:id="colProducts" text="Products" prefWidth="220" />
+            <TableColumn fx:id="colStatus" text="Status" prefWidth="120" />
+            <TableColumn fx:id="colTotal" text="Total" prefWidth="120" />
+            <TableColumn fx:id="colActions" text="" prefWidth="120" />
+        </columns>
+    </TableView>
+
+    <HBox spacing="8" alignment="CENTER_RIGHT">
+        <Label fx:id="lblInfo" />
+    </HBox>
+
+</VBox>

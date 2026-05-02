@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.papantsh.onlineshop.AdminUsersController"
+      spacing="15" alignment="CENTER"
+      style="-fx-padding: 20; 
+             -fx-background-color: linear-gradient(to bottom right, #36D1DC, #5B86E5); 
+             -fx-font-family: 'Arial';">
+
+    <!-- Title -->
+    <Label text="Manage Users" 
+           style="-fx-font-size:24px; -fx-font-weight:bold; -fx-text-fill:#2C3E50;"/>
+
+    <!-- Users Table -->
+    <TableView fx:id="tableUsers" prefHeight="250" prefWidth="700"
+               style="-fx-background-radius:12; 
+                      -fx-border-radius:12; 
+                      -fx-border-color:#2980B9; 
+                      -fx-border-width:2; 
+                      -fx-background-color:white;">
+        <columns>
+            <TableColumn fx:id="colId" text="ID" prefWidth="50" style="-fx-font-weight:bold;"/>
+            <TableColumn fx:id="colUsername" text="Username" prefWidth="150" style="-fx-font-weight:bold;"/>
+            <TableColumn fx:id="colEmail" text="Email" prefWidth="200" style="-fx-font-weight:bold;"/>
+            <TableColumn fx:id="colRole" text="Role" prefWidth="100" style="-fx-font-weight:bold;"/>
+            <TableColumn fx:id="colStatus" text="Status" prefWidth="80" style="-fx-font-weight:bold;"/>
+            <TableColumn fx:id="colCreatedAt" text="Created" prefWidth="120" style="-fx-font-weight:bold;"/>
+        </columns>
+    </TableView>
+
+    <!-- Action Buttons -->
+    <HBox spacing="12" alignment="CENTER">
+        <Button text="View Orders" fx:id="btnViewOrders"
+                style="-fx-background-color:#3498DB; -fx-text-fill:white; -fx-font-weight:bold; -fx-background-radius:12; -fx-cursor:hand;"/>
+        <Button text="Toggle Active" fx:id="btnToggle"
+                style="-fx-background-color:#E67E22; -fx-text-fill:white; -fx-font-weight:bold; -fx-background-radius:12; -fx-cursor:hand;"/>
+        <Button text="Reset Password" fx:id="btnReset"
+                style="-fx-background-color:#F1C40F; -fx-text-fill:white; -fx-font-weight:bold; -fx-background-radius:12; -fx-cursor:hand;"/>
+        <Button text="Refresh" fx:id="btnRefresh"
+                style="-fx-background-color:#2ECC71; -fx-text-fill:white; -fx-font-weight:bold; -fx-background-radius:12; -fx-cursor:hand;"/>
+    </HBox>
+
+    <!-- Status Label -->
+    <Label fx:id="statusLabel" textFill="red" style="-fx-font-weight:bold; -fx-font-size:14px;"/>
+
+</VBox>

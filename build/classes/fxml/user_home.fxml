@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.papantsh.onlineshop.UserHomeController" prefWidth="900" prefHeight="700">
+    <children>
+        <VBox spacing="12" AnchorPane.topAnchor="10" AnchorPane.leftAnchor="10" AnchorPane.rightAnchor="10" AnchorPane.bottomAnchor="10">
+            <HBox spacing="12">
+                <Region HBox.hgrow="ALWAYS" />
+                <Button text="← Back" fx:id="btnHomePrev" />
+                <Button text="Shop →" fx:id="btnHomeNext" />
+            </HBox>
+
+            <Label fx:id="lblWelcome" text="Welcome!" style="-fx-font-size: 22px; -fx-font-weight: bold;" />
+
+            <HBox spacing="12">
+                <HBox spacing="6" style="-fx-background-color: white; -fx-padding:12; -fx-effect: dropshadow(two-pass-box, rgba(0,0,0,0.06), 6,0,0,2);">
+                    <VBox>
+                        <Label text="Total Orders" />
+                        <Label fx:id="lblTotalOrders" text="0" style="-fx-font-size:18; -fx-font-weight:bold;" />
+                    </VBox>
+                </HBox>
+                <HBox spacing="6" style="-fx-background-color: white; -fx-padding:12; -fx-effect: dropshadow(two-pass-box, rgba(0,0,0,0.06), 6,0,0,2);">
+                    <VBox>
+                        <Label text="Pending Orders" />
+                        <Label fx:id="lblPendingOrders" text="0" style="-fx-font-size:18; -fx-font-weight:bold;" />
+                    </VBox>
+                </HBox>
+                <HBox spacing="6" style="-fx-background-color: white; -fx-padding:12; -fx-effect: dropshadow(two-pass-box, rgba(0,0,0,0.06), 6,0,0,2);">
+                    <VBox>
+                        <Label text="Completed Orders" />
+                        <Label fx:id="lblCompletedOrders" text="0" style="-fx-font-size:18; -fx-font-weight:bold;" />
+                    </VBox>
+                </HBox>
+                <HBox spacing="6" style="-fx-background-color: white; -fx-padding:12; -fx-effect: dropshadow(two-pass-box, rgba(0,0,0,0.06), 6,0,0,2);">
+                    <VBox>
+                        <Label text="Cart Items" />
+                        <Label fx:id="lblCartCount" text="0" style="-fx-font-size:18; -fx-font-weight:bold;" />
+                    </VBox>
+                </HBox>
+            </HBox>
+
+            <HBox spacing="10">
+                <Button text="Start Shopping" fx:id="btnStartShopping" />
+                <Button text="View Cart" fx:id="btnViewCart" />
+                <Button text="Order History" fx:id="btnOrderHistory" />
+            </HBox>
+
+            <Separator />
+
+            <Label text="Recent Orders" style="-fx-font-size: 16px; -fx-padding: 6 0 0 0;" />
+            <TableView fx:id="tblRecentOrders" prefHeight="180">
+                <columns>
+                    <TableColumn fx:id="colOrderId" text="Order ID" prefWidth="80" />
+                    <TableColumn fx:id="colOrderDate" text="Date" prefWidth="180" />
+                    <TableColumn fx:id="colOrderStatus" text="Status" prefWidth="120" />
+                    <TableColumn fx:id="colOrderAmount" text="Amount" prefWidth="120" />
+                </columns>
+            </TableView>
+
+            <Separator />
+
+            <Label text="Featured Products" style="-fx-font-size: 16px; -fx-padding: 6 0 0 0;" />
+            <ScrollPane fitToHeight="true" fitToWidth="true" prefHeight="180">
+                <content>
+                    <HBox fx:id="hboxProducts" spacing="12" style="-fx-padding:8;" />
+                </content>
+            </ScrollPane>
+
+        </VBox>
+    </children>
+</AnchorPane>

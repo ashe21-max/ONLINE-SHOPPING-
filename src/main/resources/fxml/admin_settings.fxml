@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<VBox xmlns="http://javafx.com/javafx/20" 
+      xmlns:fx="http://javafx.com/fxml/1" 
+      fx:controller="com.papantsh.onlineshop.SettingsController" 
+      spacing="15"
+      style="-fx-padding: 20; 
+             -fx-background-color: linear-gradient(to bottom right, #36D1DC, #5B86E5);">
+
+    <!-- Title -->
+    <Label text="Admin Settings" 
+           style="-fx-font-size: 26px; -fx-font-weight: bold; -fx-text-fill:#2C3E50;" />
+
+    <!-- Admin Password Section -->
+    <TitledPane text="Admin Password" expanded="true"
+                style="-fx-font-weight:bold; -fx-text-fill:#34495E; -fx-background-radius:12; -fx-background-color: rgba(255,255,255,0.9);">
+        <GridPane hgap="10" vgap="10" style="-fx-padding:15;">
+            <Label text="Current password:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+            <PasswordField fx:id="pfCurrent" GridPane.rowIndex="0" GridPane.columnIndex="1" 
+                           style="-fx-background-radius:8; -fx-padding:5;"/>
+            <Label text="New password:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+            <PasswordField fx:id="pfNew" GridPane.rowIndex="1" GridPane.columnIndex="1" 
+                           style="-fx-background-radius:8; -fx-padding:5;"/>
+            <Label text="Confirm new:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+            <PasswordField fx:id="pfConfirm" GridPane.rowIndex="2" GridPane.columnIndex="1" 
+                           style="-fx-background-radius:8; -fx-padding:5;"/>
+            <HBox spacing="10" GridPane.rowIndex="3" GridPane.columnIndex="1" alignment="CENTER_RIGHT">
+                <Button text="Change Password" fx:id="btnChangePassword" 
+                        style="-fx-background-color:#2ECC71; -fx-text-fill:white; -fx-font-weight:bold; -fx-background-radius:12; -fx-cursor:hand;"/>
+                <Label fx:id="lblPassStatus" textFill="green" style="-fx-font-weight:bold;"/>
+            </HBox>
+        </GridPane>
+    </TitledPane>
+
+    <!-- System Section -->
+    <TitledPane text="System" expanded="false"
+                style="-fx-font-weight:bold; -fx-text-fill:#34495E; -fx-background-radius:12; -fx-background-color: rgba(255,255,255,0.9);">
+        <VBox spacing="10" style="-fx-padding:15;">
+            <HBox spacing="10">
+                <Label text="DB file:" />
+                <Label fx:id="lblDbPath" style="-fx-font-weight: bold; -fx-text-fill:#2C3E50;" />
+            </HBox>
+            <HBox spacing="10">
+                <Button text="Backup DB" fx:id="btnBackup" 
+                        style="-fx-background-color:#3498DB; -fx-text-fill:white; -fx-font-weight:bold; -fx-background-radius:12; -fx-cursor:hand;"/>
+                <Button text="Export CSV (Products, Users, Orders)" fx:id="btnExportCsv" 
+                        style="-fx-background-color:#F1C40F; -fx-text-fill:white; -fx-font-weight:bold; -fx-background-radius:12; -fx-cursor:hand;"/>
+                <Label fx:id="lblExportStatus" textFill="green" style="-fx-font-weight:bold;"/>
+            </HBox>
+        </VBox>
+    </TitledPane>
+
+    <!-- Maintenance Section -->
+    <TitledPane text="Maintenance" expanded="false"
+                style="-fx-font-weight:bold; -fx-text-fill:#34495E; -fx-background-radius:12; -fx-background-color: rgba(255,255,255,0.9);">
+        <VBox spacing="10" style="-fx-padding:15;">
+            <Button text="Re-run DB migrations" fx:id="btnMigrate"
+                    style="-fx-background-color:#9B59B6; -fx-text-fill:white; -fx-font-weight:bold; -fx-background-radius:12; -fx-cursor:hand;"/>
+            <Button text="Open backups folder" fx:id="btnOpenBackups"
+                    style="-fx-background-color:#E67E22; -fx-text-fill:white; -fx-font-weight:bold; -fx-background-radius:12; -fx-cursor:hand;"/>
+        </VBox>
+    </TitledPane>
+
+</VBox>

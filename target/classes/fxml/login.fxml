@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.papantsh.onlineshop.LoginController"
+            prefWidth="600" prefHeight="500"
+            style="-fx-background-color: linear-gradient(to bottom right, #36D1DC, #5B86E5);">
+
+    <children>
+        <VBox spacing="15" alignment="CENTER"
+              AnchorPane.leftAnchor="200" AnchorPane.rightAnchor="200"
+              AnchorPane.topAnchor="20" AnchorPane.bottomAnchor="20"
+              style="-fx-background-color: rgba(255,255,255,0.9);
+                     -fx-background-radius: 20;
+                     -fx-padding: 25;
+                     -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 15, 0, 0, 5);">
+
+            <!-- Title -->
+            <Label text="Online Shop Login"
+                   style="-fx-font-size: 24px;
+                          -fx-font-weight: bold;
+                          -fx-text-fill: #2C3E50;
+                          -fx-padding: 10;" />
+
+            <!-- Username & Password Fields -->
+            <TextField fx:id="usernameField" promptText="Username" prefWidth="250"
+                       style="-fx-background-radius: 10;
+                              -fx-background-color: white;
+                              -fx-padding: 8;
+                              -fx-font-size: 14px;
+                              -fx-border-color: #2980B9;
+                              -fx-border-radius: 10;" />
+
+            <PasswordField fx:id="passwordField" promptText="Password" prefWidth="250"
+                           style="-fx-background-radius: 10;
+                                  -fx-background-color: white;
+                                  -fx-padding: 8;
+                                  -fx-font-size: 14px;
+                                  -fx-border-color: #2980B9;
+                                  -fx-border-radius: 10;" />
+
+            <!-- Login Button -->
+            <Button text="Login" prefWidth="150" onAction="#onLoginClick"
+                    style="-fx-background-color: #2ECC71;
+                           -fx-background-radius: 15;
+                           -fx-text-fill: white;
+                           -fx-font-weight: bold;
+                           -fx-font-size: 14px;
+                           -fx-cursor: hand;
+                           -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5,0,0,2);" />
+
+            <!-- Status Label -->
+            <Label fx:id="statusLabel" textFill="red"
+                   style="-fx-font-size: 13px; -fx-font-weight: bold;" />
+
+            <!-- Bottom HBox for Forgot & Register -->
+            <HBox spacing="12" alignment="CENTER">
+                <Button text="Forgot password" onAction="#onForgotPassword"
+                        style="-fx-background-color: #F39C12;
+                               -fx-background-radius: 12;
+                               -fx-text-fill: white;
+                               -fx-font-weight: bold;
+                               -fx-font-size: 13px;
+                               -fx-padding: 6 12;
+                               -fx-cursor: hand;
+                               -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 3,0,0,1);" />
+
+                <Button text="Register" prefWidth="150" onAction="#onRegisterClick"
+                        style="-fx-background-color: #3498DB;
+                               -fx-background-radius: 12;
+                               -fx-text-fill: white;
+                               -fx-font-weight: bold;
+                               -fx-font-size: 13px;
+                               -fx-padding: 6 12;
+                               -fx-cursor: hand;
+                               -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 3,0,0,1);" />
+            </HBox>
+
+        </VBox>
+    </children>
+
+</AnchorPane>

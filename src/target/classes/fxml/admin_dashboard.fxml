@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/20"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.papantsh.onlineshop.AdminDashboardController"
+            style="-fx-background-color: linear-gradient(to bottom right, #36D1DC, #5B86E5);">
+
+    <!-- Sidebar Menu -->
+    <left>
+        <VBox spacing="15" style="-fx-padding: 20; -fx-background-color: #2C3E50; -fx-alignment: center;">
+            <Button text="Dashboard" fx:id="btnAdminHome" prefWidth="150"
+                    style="-fx-background-color: #2980B9; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 12; -fx-cursor: hand;" />
+            <Button text="Manage Products" fx:id="btnProducts" prefWidth="150"
+                    style="-fx-background-color: #3498DB; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 12; -fx-cursor: hand;" />
+            <Button text="Recent Products" fx:id="btnRecentProducts" prefWidth="150"
+                    style="-fx-background-color: #3498DB; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 12; -fx-cursor: hand;" />
+            <Button text="Manage Orders" fx:id="btnOrders" prefWidth="150"
+                    style="-fx-background-color: #3498DB; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 12; -fx-cursor: hand;" />
+            <Button text="Manage Categories" fx:id="btnCategories" prefWidth="150"
+                    style="-fx-background-color: #3498DB; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 12; -fx-cursor: hand;" />
+            <Button text="Manage Users" fx:id="btnUsers" prefWidth="150"
+                    style="-fx-background-color: #3498DB; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 12; -fx-cursor: hand;" />
+            <Button text="Logout" fx:id="btnLogout" prefWidth="150"
+                    style="-fx-background-color: #E74C3C; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 12; -fx-cursor: hand;" />
+        </VBox>
+    </left>
+
+    <!-- Topbar -->
+    <top>
+        <fx:include fx:id="topbar" source="topbar.fxml" />
+    </top>
+
+    <!-- Center Dashboard Content -->
+    <center>
+        <StackPane fx:id="centerPane" style="-fx-background-color: #ECF0F1; -fx-padding:20;">
+            <VBox spacing="18">
+
+                <!-- Welcome Label -->
+                <Label fx:id="lblWelcome" text="Welcome Admin!" 
+                       style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #2C3E50;" />
+
+                <!-- Summary Boxes -->
+                <HBox spacing="12">
+                    <VBox style="-fx-background-color: white; -fx-padding:15; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.15), 8, 0, 0, 3); -fx-background-radius: 12;" prefWidth="150">
+                        <Label text="Total Products" style="-fx-font-size:14px; -fx-text-fill:#34495E;" />
+                        <Label fx:id="lblTotalProducts" text="0" style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill:#2C3E50;" />
+                    </VBox>
+                    <VBox style="-fx-background-color: white; -fx-padding:15; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.15), 8, 0, 0, 3); -fx-background-radius: 12;" prefWidth="150">
+                        <Label text="Total Orders" style="-fx-font-size:14px; -fx-text-fill:#34495E;" />
+                        <Label fx:id="lblTotalOrders" text="0" style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill:#2C3E50;" />
+                    </VBox>
+                    <VBox style="-fx-background-color: white; -fx-padding:15; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.15), 8, 0, 0, 3); -fx-background-radius: 12;" prefWidth="150">
+                        <Label text="Pending Orders" style="-fx-font-size:14px; -fx-text-fill:#34495E;" />
+                        <Label fx:id="lblPendingOrders" text="0" style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill:#E67E22;" />
+                    </VBox>
+                    <VBox style="-fx-background-color: white; -fx-padding:15; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.15), 8, 0, 0, 3); -fx-background-radius: 12;" prefWidth="150">
+                        <Label text="Total Users" style="-fx-font-size:14px; -fx-text-fill:#34495E;" />
+                        <Label fx:id="lblTotalUsers" text="0" style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill:#2C3E50;" />
+                    </VBox>
+                </HBox>
+
+                <!-- Recent Orders Table -->
+                <Label text="Recent Orders" style="-fx-font-size: 16px; -fx-text-fill: #2C3E50; -fx-font-weight: bold;"/>
+                <TableView fx:id="tblRecentOrders" prefHeight="240" prefWidth="700"
+                           style="-fx-background-radius: 12; -fx-border-radius: 12; -fx-border-color: #2980B9; -fx-border-width: 2; -fx-background-color:white;">
+                    <columns>
+                        <TableColumn fx:id="colOrderId" text="ID" prefWidth="60" style="-fx-font-weight:bold;" />
+                        <TableColumn fx:id="colOrderUser" text="User" prefWidth="160" style="-fx-font-weight:bold;" />
+                        <TableColumn fx:id="colOrderDate" text="Date" prefWidth="160" style="-fx-font-weight:bold;" />
+                        <TableColumn fx:id="colOrderTotal" text="Total (Birr)" prefWidth="120" style="-fx-font-weight:bold;" />
+                        <TableColumn fx:id="colOrderStatus" text="Status" prefWidth="120" style="-fx-font-weight:bold;" />
+                    </columns>
+                </TableView>
+
+            </VBox>
+        </StackPane>
+    </center>
+
+</BorderPane>
